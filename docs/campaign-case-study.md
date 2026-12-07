@@ -47,6 +47,10 @@ Mỗi kết luận cần biết source và môi trường nào đã được ki�
 
 Tôi nối yêu cầu với phần triển khai và bằng chứng, đồng thời rà chiều ngược lại từ từng câu tuyên bố hoàn tất. Tài liệu cần thể hiện quyết định hiện hành và điều kiện còn mở để người nhận có thể tiếp tục công việc.
 
+## Kỹ thuật, nghiệp vụ và kiến trúc
+
+[Bản phân tích chi tiết](campaign-engineering.md) mở rộng về hai giai đoạn kiến trúc, approval/assignment/Shop, transaction, row lock, optimistic concurrency, idempotency, ngày Việt Nam, validation và ranh giới tích hợp.
+
 ## Giá trị của trải nghiệm
 
 Campaign giúp tôi phát triển cách nhìn toàn bộ vòng đời một chức năng, từ ý định nghiệp vụ đến dữ liệu và kiểm chứng. Tôi học cách tiếp nhận review, biến phát hiện thành tình huống kiểm thử và diễn đạt tiến độ đúng với bằng chứng.

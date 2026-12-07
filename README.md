@@ -15,6 +15,7 @@ Kinh nghiệm qua Campaign Demonstrator, chuyển đổi backend PHP, kiểm th�
 - [Case study Campaign](docs/campaign-case-study.md)
 - [Case study trên website](https://hoanghaiphong15.github.io/campaign.html)
 - [Kinh nghiệm thực tiễn](docs/practical-lessons.md)
+- [Kỹ thuật, nghiệp vụ và kiến trúc](docs/campaign-engineering.md)
 
 ### Các dự án cá nhân
 

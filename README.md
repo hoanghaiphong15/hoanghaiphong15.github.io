@@ -1,6 +1,8 @@
-# hoanghaiphong15 — Portfolio
+# Hoàng Hải Phòng — Backend Developer Portfolio
 
-Portfolio cá nhân về tư duy sản phẩm, backend và kiểm chứng chất lượng.
+Portfolio ứng tuyển theo hướng Backend Developer, với thế mạnh phân tích nghiệp vụ và kiểm chứng chất lượng.
+
+**Liên hệ:** [zhuyhoangz15@gmail.com](mailto:zhuyhoangz15@gmail.com) · [GitHub](https://github.com/hoanghaiphong15)
 
 **Website:** https://hoanghaiphong15.github.io/
 
@@ -11,6 +13,7 @@ Portfolio cá nhân về tư duy sản phẩm, backend và kiểm chứng chất
 Kinh nghiệm qua Campaign Demonstrator, chuyển đổi backend PHP, kiểm thử hồi quy, tổng hợp phản hồi và chuẩn bị bàn giao. Case study tập trung vào cách làm rõ nghiệp vụ, bảo vệ dữ liệu và giữ kết luận đúng phạm vi kiểm chứng local.
 
 - [Case study Campaign](docs/campaign-case-study.md)
+- [Case study trên website](https://hoanghaiphong15.github.io/campaign.html)
 - [Kinh nghiệm thực tiễn](docs/practical-lessons.md)
 
 ### Các dự án cá nhân
@@ -33,7 +36,8 @@ Mở http://127.0.0.1:4173. GitHub Pages phục vụ trực tiếp nhánh `main`
 ## Cập nhật nội dung
 
 - `index.html`: nội dung portfolio và liên kết dự án.
-- `styles.css`: giao diện responsive, kiểu chữ và màu sắc.
+- `campaign.html`: case study dành cho nhà tuyển dụng, đóng góp, tình huống xử lý lỗi và kết quả theo checkpoint.
+- `theme.css`: giao diện responsive, kiểu chữ và màu sắc.
 - `script.js`: bộ lọc dự án có hỗ trợ trạng thái truy cập.
 - `docs/`: case study và bài học có thể đọc trực tiếp trên GitHub.
 

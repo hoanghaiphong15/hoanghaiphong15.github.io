@@ -1,5 +1,9 @@
 # Campaign SCCK — Kết nối nghiệp vụ, backend và kiểm chứng
 
+Tác giả portfolio: **Hoàng Hải Phòng** · Định hướng: Backend Developer.
+
+[Đọc case study đầy đủ trên website](https://hoanghaiphong15.github.io/campaign.html).
+
 ## Bối cảnh
 
 Campaign đặt ra bài toán tổ chức chiến dịch và mã ưu đãi cho nhiều nhóm người dùng, gồm Staff, Shop và Buyer. Vòng đời chức năng đi qua những trạng thái như nháp, gửi duyệt và phê duyệt; mỗi thao tác chịu điều kiện về quyền, phạm vi dữ liệu và trạng thái hiện tại.
@@ -24,6 +28,8 @@ Cách xử lý tập trung vào tái hiện lỗi trước khi sửa, giữ phé
 Bài học tôi rút ra: chức năng tạo thành công chưa đủ; dữ liệu tự sinh phải tiếp tục hợp lệ trong những bước sử dụng sau đó.
 
 ## Các nguyên tắc kỹ thuật tôi học được
+
+Checkpoint local ngày 07/12/2026: hai lỗi biên đã được xử lý, 6/6 ca regression tập trung đạt với 105 assertions. Full suite của dự án ghi nhận 1.212 tests/12.688 assertions, 0 failure/error/skip trong mỗi lượt PHPUnit và Artisan; không cộng hai lượt thành số test độc lập. Đây là kết quả chung của bộ kiểm thử dự án tại local candidate, không phải số test cá nhân tôi viết hoặc kết luận triển khai production.
 
 ### Hợp đồng hành vi trước chi tiết triển khai
 

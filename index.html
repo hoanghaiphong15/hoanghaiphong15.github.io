@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio hoanghaiphong15: Campaign SCCK, backend, kiểm thử, tài liệu kỹ thuật và những bài học từ quá trình xây dựng sản phẩm.">
+  <meta name="theme-color" content="#101b26">
+  <title>hoanghaiphong15 — Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung chính</a>
+  <header class="header wrap">
+    <a class="brand" href="#" aria-label="Trang đầu portfolio"><span class="monogram">H.</span><span>hoanghaiphong15<br><small>SELECTED WORK & LEARNINGS</small></span></a>
+    <nav aria-label="Điều hướng chính"><a href="#campaign">Campaign SCCK</a><a href="#projects">Dự án</a><a href="#lessons">Kinh nghiệm</a><a href="#contact">Kết nối</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow">PRODUCT THINKING · BACKEND · QUALITY</p>
+        <h1 id="hero-title">Từ ý tưởng<br>đến <em>bằng chứng.</em></h1>
+        <p class="intro">Tôi xây dựng sản phẩm với sự quan tâm dành cho nghiệp vụ, dữ liệu và chất lượng. Tôi muốn hiểu vì sao một chức năng cần tồn tại, làm cho nó hoạt động đúng và giúp người tiếp theo có thể kiểm chứng.</p>
+        <div class="actions"><a class="button primary" href="#campaign">Khám phá Campaign SCCK</a><a class="text-link" href="https://github.com/hoanghaiphong15">GitHub của tôi</a></div>
+      </div>
+      <aside class="work-note" aria-label="Cách tôi tiếp cận công việc">
+        <div class="note-top"><span>ENGINEERING NOTEBOOK</span><span class="note-mark">H /</span></div>
+        <p class="note-quote">“Chạy được” là điểm bắt đầu.<br><strong>Hiểu và chứng minh được<br>mới tạo nên sự tin cậy.</strong></p>
+        <div class="note-flow"><div><b>Yêu cầu</b><span>Quy tắc & tình huống</span></div><div><b>Triển khai</b><span>API & dữ liệu</span></div><div><b>Kiểm chứng</b><span>Test & bằng chứng</span></div><div><b>Bàn giao</b><span>Tài liệu & giới hạn</span></div></div>
+        <p class="note-foot">Cách làm được đúc kết qua dự án Campaign SCCK.</p>
+      </aside>
+    </section>
+    <div class="focus-strip"><div class="wrap"><span>Tôi quan tâm đến</span><p>Nghiệp vụ rõ ràng</p><i>/</i><p>Dữ liệu nhất quán</p><i>/</i><p>Kiểm thử có ý nghĩa</p><i>/</i><p>Bàn giao có thể tiếp nối</p></div></div>
+    <section id="campaign" class="section wrap" aria-labelledby="campaign-title">
+      <div class="section-heading"><p class="eyebrow">DỰ ÁN TIÊU BIỂU</p><span>CASE STUDY · SCCK</span></div>
+      <div class="featured">
+        <div class="featured-intro"><span class="pill">Campaign Demonstrator & PHP migration</span><h2 id="campaign-title">Campaign<br>SCCK<span>.</span></h2><p>Từ mô hình trải nghiệm chiến dịch đến backend PHP và hồ sơ kiểm chứng: một hành trình kết nối tư duy sản phẩm với kỷ luật kỹ thuật.</p><div class="tags"><span>PHP / Laravel</span><span>MariaDB</span><span>Redis</span><span>Docker</span><span>PHPUnit</span><span>Playwright</span></div></div>
+        <div class="featured-detail"><p class="eyebrow">BÀI TOÁN</p><h3>Một luồng nghiệp vụ.<br>Nhiều vai trò và điều kiện.</h3><p>Campaign có các bề mặt Staff, Shop và Buyer, cùng vòng đời nháp, gửi duyệt và phê duyệt. Mỗi thay đổi cần thống nhất giữa quyền thao tác, trạng thái, dữ liệu và API.</p><div class="scope-grid"><div><b>Product</b><p>Làm rõ tình huống, quyết định nghiệp vụ và tiêu chí chấp nhận.</p></div><div><b>Engineering</b><p>Tham gia chuyển đổi backend, rà hợp đồng API và xử lý dữ liệu biên.</p></div><div><b>Quality</b><p>Tái hiện lỗi, kiểm thử hồi quy và đối chiếu kết quả theo phiên bản.</p></div><div><b>Handoff</b><p>Tổng hợp phản hồi, tài liệu tích hợp và các điều kiện còn mở.</p></div></div></div>
+      </div>
+      <div class="case-bottom"><p><strong>Phạm vi kinh nghiệm:</strong> demonstrator, phát triển và kiểm chứng local, chuẩn bị tích hợp và bàn giao. Những kết quả này được trình bày trong đúng phạm vi kiểm tra.</p><a class="text-link" href="docs/campaign-case-study.md">Đọc case study dạng Markdown</a></div>
+      <details class="deep-dive"><summary>Mở câu chuyện kỹ thuật: khi nhân bản thành công nhưng bản sao không sửa được <span aria-hidden="true">+</span></summary><div class="story-grid"><div><p class="eyebrow">TÌNH HUỐNG</p><h3>Lỗi chỉ xuất hiện ở bước tiếp theo.</h3><p>Một tên hợp lệ sát giới hạn có thể vượt giới hạn sau khi hệ thống thêm hậu tố cho bản sao. Thao tác tạo thành công nhưng bước chỉnh sửa sau đó thất bại. Chuỗi Unicode cũng có thể bị hỏng nếu cắt theo byte.</p></div><div><p class="eyebrow">CÁCH TIẾP CẬN</p><p>Tái hiện lỗi bằng dữ liệu biên; kiểm tra độ dài theo ký tự; dành chỗ cho hậu tố trong giới hạn. Giữ test hồi quy để kiểm cả tạo, đọc lại, chỉnh sửa và tính toàn vẹn của dữ liệu nguồn.</p><p class="takeaway">Bài học: dữ liệu hệ thống tự sinh phải tiếp tục hợp lệ trong toàn bộ vòng đời sử dụng.</p></div></div></details>
+    </section>
+    <section id="projects" class="section projects-section" aria-labelledby="projects-title"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">CÁC DỰ ÁN CÁ NHÂN</p><h2 id="projects-title">Những hướng khám phá khác.</h2></div><span>PUBLIC REPOSITORIES</span></div>
+      <p class="section-intro">Từ backend giao tiếp thời gian thực đến sản phẩm học tập. Mỗi dự án mở ra một nhóm bài toán khác nhau.</p>
+      <div class="filters" role="group" aria-label="Lọc dự án"><button type="button" class="active" aria-pressed="true" data-filter="all">Tất cả</button><button type="button" aria-pressed="false" data-filter="backend">Backend</button><button type="button" aria-pressed="false" data-filter="learning">Học tập & AI</button><p id="filter-result" role="status" aria-live="polite">4 dự án</p></div>
+      <div class="project-grid">
+        <article class="project-card" data-category="backend"><div class="project-top"><span>REAL-TIME BACKEND</span><span class="project-symbol" aria-hidden="true">{ }</span></div><h3>MangaHub</h3><p>Backend quản lý thư viện manga và tiến độ đọc, kết hợp REST API với các kênh giao tiếp thời gian thực.</p><ul><li>HTTP, TCP, UDP, gRPC và WebSocket</li><li>Xác thực JWT, lưu trữ SQLite và Docker</li></ul><div class="tags"><span>Go</span><span>Gin</span><span>SQLite</span></div><a class="project-link" href="https://github.com/hoanghaiphong15/mangahub">Xem repository MangaHub</a></article>
+        <article class="project-card" data-category="learning"><div class="project-top"><span>LOCAL-FIRST LEARNING</span><span class="project-symbol" aria-hidden="true">Aa</span></div><h3>IELTS Personal Trainer</h3><p>Ứng dụng luyện IELTS theo hướng local-first, tổ chức việc học theo bốn kỹ năng và ghi nhận lỗi để luyện lại.</p><ul><li>Listening, Reading, Writing và Speaking</li><li>Từ vựng SRS, mistake book và kế hoạch học</li></ul><div class="tags"><span>React / TypeScript</span><span>Node.js</span><span>Prisma</span></div><a class="project-link" href="https://github.com/hoanghaiphong15/ielts-band65">Xem repository IELTS Trainer</a></article>
+        <article class="project-card" data-category="learning backend"><div class="project-top"><span>INTERNSHIP & AI EXPLORATION</span><span class="project-symbol" aria-hidden="true">&lt;/&gt;</span></div><h3>SmartInternAi</h3><p>Dự án về kết nối sinh viên và nhà tuyển dụng. README định hướng các tính năng AI matching, phân tích khoảng trống kỹ năng và phỏng vấn thử.</p><ul><li>Backend Java với Spring Boot và REST API</li><li>Khám phá ứng dụng AI trong hành trình thực tập</li></ul><div class="tags"><span>Java</span><span>Spring Boot</span><span>JWT</span></div><a class="project-link" href="https://github.com/hoanghaiphong15/SmartInternAi">Xem repository SmartInternAi</a></article>
+        <article class="project-card" data-category="backend"><div class="project-top"><span>WEB APPLICATION</span><span class="project-symbol" aria-hidden="true">⌂</span></div><h3>House Renting</h3><p>Dự án ứng dụng thuê nhà, với cấu trúc backend Java/Maven và frontend riêng trong cùng repository.</p><ul><li>Tổ chức mã nguồn cho ứng dụng web</li><li>Có báo cáo dự án đi kèm repository</li></ul><div class="tags"><span>Java</span><span>Maven</span><span>JavaScript</span></div><a class="project-link" href="https://github.com/hoanghaiphong15/houserenting">Xem repository House Renting</a></article>
+      </div><p class="source-note">Mô tả dự án cá nhân dựa trên README và cấu trúc repository công khai; tính năng định hướng được ghi rõ trong từng dự án.</p>
+    </div></section>
+    <section id="lessons" class="section wrap" aria-labelledby="lessons-title"><div class="lessons-layout"><div class="lessons-heading"><p class="eyebrow">KINH NGHIỆM THỰC TIỄN</p><h2 id="lessons-title">Điều tôi mang theo<br>sau mỗi lần review.</h2><p>Campaign giúp tôi nhìn một chức năng trong toàn bộ hành trình: từ quyết định nghiệp vụ đến dữ liệu, kiểm thử và người nhận bàn giao.</p><a class="text-link" href="docs/practical-lessons.md">Đọc bản đúc kết đầy đủ</a></div><div class="lesson-list"><article><h3>Làm rõ trước khi làm nhanh.</h3><p>Chuyển yêu cầu thành tình huống: ai thao tác, trên đối tượng nào, ở trạng thái nào và phải từ chối khi nào.</p></article><article><h3>Kiểm cả những gì không nên xảy ra.</h3><p>Dữ liệu biên, truy cập sai phạm vi, retry và lỗi giữa chừng cho thấy những vấn đề mà happy path dễ bỏ qua.</p></article><article><h3>Mọi kết luận đều cần điểm tựa.</h3><p>Gắn kết quả với đúng source, phiên bản và môi trường. Phân biệt test local, tích hợp thực và phê duyệt triển khai.</p></article><article><h3>Bàn giao là một phần của sản phẩm.</h3><p>Giữ tài liệu thống nhất với quyết định hiện hành và chỉ rõ phần đã kiểm chứng, phần còn phụ thuộc.</p></article><article><h3>AI cần được kiểm chứng.</h3><p>Dùng AI để hỗ trợ triển khai và tổng hợp, sau đó đối chiếu với yêu cầu gốc, source và kết quả thực thi.</p></article></div></div></section>
+    <section class="approach wrap" aria-labelledby="approach-title"><p class="eyebrow">CÁCH TÔI LÀM VIỆC</p><h2 id="approach-title">Hiểu rõ. Làm đúng. Để lại dấu vết.</h2><p>Tôi quan tâm đến công việc kết nối phân tích nghiệp vụ, phát triển backend và kiểm chứng chất lượng. Tôi xây dựng năng lực qua những dự án cụ thể, tiếp nhận phản hồi và ghi lại bài học để lần sau làm tốt hơn.</p><div class="skill-lines"><p><b>Backend & dữ liệu</b><span>PHP / Laravel · Java / Spring Boot · Go · SQL</span></p><p><b>Kiểm chứng & công cụ</b><span>PHPUnit · Playwright · Docker · Git / GitHub</span></p><p><b>Sản phẩm & tài liệu</b><span>Use case · API contract · Acceptance criteria · Handoff</span></p></div></section>
+    <section id="contact" class="contact wrap" aria-labelledby="contact-title"><p class="eyebrow">KẾT NỐI</p><h2 id="contact-title">Cùng trao đổi về<br>một bài toán thực tế.</h2><p>Xem mã nguồn, những dự án tôi đang khám phá và hành trình phát triển của tôi trên GitHub.</p><a class="button primary" href="https://github.com/hoanghaiphong15">Ghé GitHub của tôi</a></section>
+  </main><footer class="footer wrap"><span>hoanghaiphong15 · Portfolio</span><span>Cập nhật tháng 12 / 2026</span><a href="#">Về đầu trang</a></footer>
+</body>
+</html>

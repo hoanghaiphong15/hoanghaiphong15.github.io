@@ -135,3 +135,7 @@ Phần xử lý lỗi nhân bản và regression có tình huống trước–sa
 Các số liệu regression và full suite trong case study thuộc checkpoint local ngày 07/12/2026. Kết quả của demonstrator, source inspection, helper test, database integration và luồng HTTP thật cần được đọc riêng. Nội dung này không xác nhận SCCK đã nghiệm thu hoặc triển khai production.
 
 [Case study trên website](https://hoanghaiphong15.github.io/campaign.html) · [Tổng quan portfolio](../README.md)
+
+## Cơ chế backend đã đối chiếu
+
+[Bảng áp dụng, bằng chứng local và giới hạn](campaign-mechanisms.md).

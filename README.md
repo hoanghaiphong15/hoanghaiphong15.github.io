@@ -45,3 +45,7 @@ Mở http://127.0.0.1:4173. GitHub Pages phục vụ trực tiếp nhánh `main`
 Phần Campaign là bản tổng hợp kinh nghiệm dành cho portfolio. Các tài liệu, hội thoại, log, thông tin cấu hình và chi tiết kiểm toán nội bộ không được sao chép vào repository này. Phần dự án cá nhân dẫn về nguồn công khai; README có thể chứa cả tính năng định hướng nên không dùng làm cam kết mọi tính năng đã được triển khai.
 
 Nội dung cập nhật ngày 07/12/2026.
+
+## Cơ chế backend đã đối chiếu
+
+[Bảng áp dụng, bằng chứng local và giới hạn](docs/campaign-mechanisms.md).
